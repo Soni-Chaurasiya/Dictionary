@@ -1,0 +1,123 @@
+:root{
+    --header-color: #008080;
+    --bcg-color: #f5f5f5;
+    --padding: 20px;
+    --text-color: white;
+    --border-radius: 5px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: var(--bcg-color);
+    width: 100vw;
+}
+header{
+    background-color: var(--header-color);
+    padding: var(--padding);
+    color: var(--text-color);
+}
+
+header nav h1{
+    font-size: 36px;
+
+}
+
+main{
+    min-height: 80vh;
+    padding: var(--padding);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+form{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+form input[type="text"], 
+button[type="submit"],
+.result div a{
+    border: none;
+    padding: var(--padding);
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: var(--border-radius);
+}
+
+form input[type="text"]{
+    flex-grow: 1;
+}
+
+form input[type="text"]:active{
+    border: rgb(238, 157, 5);
+}
+
+form button[type="submit"]{
+    background-color: var(--header-color);
+    color: var(--bcg-color);
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.result{
+    background-color: #fff;
+    padding: var(--padding);
+    border-radius: var(--border-radius);
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.result p{
+    margin-top: 10px;
+}
+
+.partOfSpeech{
+    font-style: italic;
+    color: #808080;
+}
+
+.result div{
+    margin-top: 20px;
+}
+
+.result div a{
+    text-decoration: none;
+    background-color: var(--header-color);
+    color: var(--bcg-color);
+    padding: 10px;
+}
+
+.result li{
+    padding: calc(var(--padding)/6);
+    margin-left: 20px;
+}
+
+footer{
+    background-color: var(--header-color);
+    text-align: center;
+    padding: var(--padding);
+    color: var(--bcg-color);
+    font-size: 18px;
+    position: fixed;
+    width: 100vw;
+
+}
+
+@media  screen and (max-width:325px) {
+    main form{
+        flex-direction: column;
+    }
+    form button[type="submit"]{
+        margin-top: 10px;
+        margin-left: 0;
+    }
+    main{
+        min-height: 73vh;
+    }
+}
